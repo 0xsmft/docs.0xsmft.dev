@@ -1,5 +1,33 @@
 # Release Notes
 
+### 1.0.0
+
+*01 January 2027, 0000 hrs*
+
+Features:
+
+First ever full release.
+
+macOS Support, Linux Support.
+
+- Gizmo control for multiple entities that actually works
+- macOS support
+- Localisation Tables
+- Linux Support
+- Camera Shake
+- Update Vulkan version
+- Volumetric clouds
+- Retina support for macOS in the editor
+- Built in resource manager
+- Root motion (Animation)
+- Endless grid
+- Better include tracking in the build tool
+- Publisher property in project settings
+- Performance fixes
+- Stability fixes
+
+Tag link [here](https://github.com/0xsmft/Saturn-Engine/releases/tag/release-1.0.0)
+
 ### 0.2.7
 
 *27 Sept 2026, 2143 hrs*

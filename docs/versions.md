@@ -4,7 +4,7 @@ Each version in Saturn has a display name and an internal number.
 
 !!! info "In short"
 
-    The lastest verison is Alpha 0.2.7, 8199, D17KF
+    The lastest verison is Release 1.0.0, 8200, X31AP
 
 ### Past Version Table
 
@@ -28,6 +28,7 @@ Each version in Saturn has a display name and an internal number.
 | Alpha | 0.2.6 | 8198 | 27 July 2026  | L27AP
 | Alpha | 0.2.7 | 8199 | 27 Sept 2026  | D17KF
 | Release | 1.0.0 | 8200 | 1 Jan 2027  | X31AP
+| Release | 1.0.1 | 8201 | 4 Jan 2027  | X32AP
 
 ### UBID
 
